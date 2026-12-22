@@ -109,6 +109,10 @@ export class LoginpageComponent implements OnInit, OnDestroy {
     setTimeout(() => this.startCamera(), 150);
   }
 
+  openFormLogin(): void {
+    this.router.navigate(['/login-form']);
+  }
+
   closeCameraLogin(): void {
     this.cameraLoginVisible = false;
     this.stopCameraInternal();

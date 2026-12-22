@@ -1,5 +1,6 @@
 import { Routes } from '@angular/router';
 import { LoginpageComponent } from './component/loginpage/loginpage.component';
+import { LoginformComponent } from './component/loginform/loginform.component';
 import { RacinePageComponent } from './component/racine-page/racine-page.component';
 import { ScanpageComponent } from './component/scanpage/scanpage.component';
 import { CheckpageComponent } from './component/checkpage/checkpage.component';
@@ -18,7 +19,8 @@ export const routes: Routes = [
   { path: '', redirectTo: '/login', pathMatch: 'full' },
   // Pages publiques (SANS guard)
   { path: 'racine', component: RacinePageComponent, canActivate: [AuthGuard] },
-  { path: 'login',  component: LoginpageComponent  },
+  { path: 'login',  component: LoginpageComponent },
+  { path: 'login-form',  component: LoginformComponent },
   // Pages protégées (AVEC guard)
   { path: 'scanpage',        component: ScanpageComponent,      canActivate: [AuthGuard] },
   { path: 'deposit',         component: DepositpageComponent,   canActivate: [AuthGuard] },
